@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LiteRT Server</string>
+    <string name="notification_channel_name">LiteRT Server Service</string>
+    <string name="notification_channel_desc">Shows active status and port of the on-device LiteRT-LM HTTP inference server</string>
+</resources>

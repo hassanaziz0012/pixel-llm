@@ -1,0 +1,61 @@
+# Gradle files and cache
+.gradle/
+build/
+**/build/
+.kotlin/
+.kotlinc/
+
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Java / Kotlin class files & DEX
+*.class
+*.dex
+
+# Local configuration (SDK / NDK paths, local properties)
+local.properties
+
+# Signing credentials & Keystores
+*.jks
+*.keystore
+release.keystore
+
+# Android Studio & IntelliJ IDEA
+*.iml
+.idea/
+.navigation/
+captures/
+output.json
+
+# Native build artifacts
+.externalNativeBuild/
+.cxx/
+
+# Profiling and dumps
+*.hprof
+
+# Log files
+*.log
+
+# Google Services (Firebase / Analytics configuration)
+# google-services.json
+
+# Python script artifacts (scripts/)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.env
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
