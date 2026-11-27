@@ -134,3 +134,7 @@ Inside the chat:
 ```bash
 python3 scripts/test_client.py
 ```
+
+## Author
+
+Built by [Hassan Aziz](https://hassandev.me).
